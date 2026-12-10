@@ -63,9 +63,9 @@
       <p><code>Tailscale</code> <code>NFSv4</code> <code>Docker Compose</code> <code>Linux</code> <code>Shell</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Systems &amp; Geospatial Case Studies</h3>
-      <p><strong>Storage Compass:</strong> Strictly read-only Swift 6 macOS storage diagnostics (Liquid Glass UI, 80 core tests).<br/><strong>CivilGrid (<a href="https://civilgrid-sethih.vercel.app">Live App ↗</a>):</strong> LA CIP &amp; EV charger spatial synergy finder using Leaflet + Turf.js.</p>
-      <p><code>Swift 6</code> <code>SwiftPM</code> <code>React 18</code> <code>Leaflet</code> <code>Turf.js</code></p>
+      <h3>Storage Compass</h3>
+      <p>Local-first, strictly read-only macOS storage diagnostics app built as a pure SwiftPM package with Liquid Glass UI, partial-scope baseline diffs, 30-day growth trends, and 80 core tests.</p>
+      <p><code>Swift 6</code> <code>SwiftPM</code> <code>SwiftUI</code> <code>AppKit</code> <code>SQLite</code></p>
     </td>
   </tr>
 </table>
