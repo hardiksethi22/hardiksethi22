@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Senior+Backend+%26+IAM+Engineer+(300K%2B+identities+%7C+100K%2B+events%2Fday);Building+Homelab+Observability+%26+Tailscale+Mesh+Infrastructure;Shipping+MCP+Security+Tooling%2C+macOS+Swift+Apps+%26+Open+Source)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hardiksethi22.github.io-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=090A0D)](https://hardiksethi22.github.io/)
-[![Live Homelab Demo](https://img.shields.io/badge/Live%20Demo-The%20House%20Tour-34D399?style=for-the-badge&logo=docker&logoColor=090A0D)](https://hardiksethi22.github.io/the-house-tour/)
+[![Live Homelab Demo](https://img.shields.io/badge/Live%20Demo-Porchlight-34D399?style=for-the-badge&logo=docker&logoColor=090A0D)](https://hardiksethi22.github.io/porchlight/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hardiksethi22-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardiksethi22)
 [![Email](https://img.shields.io/badge/Email-hardiksethi893%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardiksethi893@gmail.com)
 
@@ -23,7 +23,7 @@
 
 - :shield: **Enterprise IAM & Security:** Architecting identity provisioning at scale (**300K+ identities**, ~100 ops/sec peak), **100K+ events/day** rogue access detection, SoD/SA compliance automation, and **Temporal + Kafka** workflows
 - :credit_card: **Real-Time Payments:** Engineered **ISO 20022** gateways and switches across global payment rails (**Zelle, TCH, NPP, STET, PayNet, Nedbank**) sustaining **99.9%** uptime
-- :desktop_computer: **Homelab & Observability:** Creator of [**The House Tour**](https://github.com/hardiksethi22/the-house-tour) — an open-source Graphite-dark multi-node homelab command center powering a dual-node **Oracle Cloud ARM + Ubuntu** cluster over **Tailscale WireGuard & NFSv4**
+- :desktop_computer: **Homelab & Observability:** Creator of [**Porchlight**](https://github.com/hardiksethi22/porchlight) — an open-source Graphite-dark multi-node homelab command center powering a dual-node **Oracle Cloud ARM + Ubuntu** cluster over **Tailscale WireGuard & NFSv4**
 - :lock: **AI Tooling & Native Systems:** Published [**@mcp-label/cli**](https://www.npmjs.com/package/@mcp-label/cli) on npm for MCP permission auditing, built native macOS Swift apps ([**TagTrail**](https://github.com/hardiksethi22/tagtrail), **Storage Compass**), and shipped **AI Photo Selector**
 - :seedling: **Open Source:** Merged upstream PRs in [**vega-org/vega-app**](https://github.com/vega-org/vega-app/pull/619) (1.8k+ ★) and [**jelhub/scimgateway**](https://github.com/jelhub/scimgateway/pull/153) (230+ ★)
 
@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/hardiksethi22/the-house-tour">The House Tour</a> · <a href="https://hardiksethi22.github.io/the-house-tour/">Live Demo ↗</a></h3>
+      <h3><a href="https://github.com/hardiksethi22/porchlight">Porchlight</a> · <a href="https://hardiksethi22.github.io/porchlight/">Live Demo ↗</a></h3>
       <p>Open-source, config-driven Graphite dark homelab observability, Tailmesh ACL &amp; React Flow topology, read-only security audit, SFTP file explorer, in-browser SSH, and one-click Privacy Mode (<code>⌘⇧P</code>).</p>
       <p><code>TypeScript</code> <code>React 19</code> <code>Express 5</code> <code>Docker</code> <code>Tailscale</code></p>
     </td>
